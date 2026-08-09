@@ -21,6 +21,7 @@ GitHub repository:
 | [07. Safety Boundary](#07-safety-boundary) | What this system does not claim to do |
 | [08. Quick Start](#08-quick-start) | How to run the current CLI prototype |
 | [09. Next Work](#09-next-work) | Recommended post-submission build plan |
+| [10. 왜 이렇게 만들었나 — 기술 선택 Q&A](#10-왜-이렇게-만들었나--기술-선택-qa) | Design rationale summary for portfolio review |
 
 ## 01. Submission Status
 
@@ -263,3 +264,25 @@ Near-term improvements:
 - keep the CLI workflow as the source of truth while adding the UI.
 
 The project should continue to prioritize traceability, safety boundaries, and reproducibility over UI polish.
+
+## 10. 왜 이렇게 만들었나 — 기술 선택 Q&A
+
+저장소의 결정 기록(`docs/06_decision_log.md`, `docs/11_mvp_agent_workflow.md`, `docs/18_next_portfolio_improvement_decision.md`)에 근거해, 주요 기술 선택의 이유를 요약합니다.
+
+**Q. 왜 프로토타입을 표준 라이브러리 Python만으로, LLM API 호출 없이 만들었나?**
+A. 기본 실행 경로가 외부 API·LLM 호출·서드파티 의존성 없이 동작하도록 설계했습니다(`prototype/run_scenario.py` 참조). API 키 없이 누구나 동일한 결과를 재현할 수 있고, 모든 산출물이 결정적(deterministic)으로 생성되므로 GitHub에서 출력 전체를 추적·검증할 수 있습니다.
+
+**Q. 왜 단일 프롬프트 리뷰어가 아니라 역할이 분리된 경량 워크플로우인가?**
+A. `docs/11_mvp_agent_workflow.md`에서 단일 프롬프트(A), 대규모 멀티에이전트(B), 경량 멀티에이전트(C) 세 안을 비교해 C를 선택했습니다. 단일 프롬프트는 도구 사용과 추적성이 약하고 대규모 시스템은 첫 MVP로 과하며, 결정적 체크·공개 소스 검색·데이터 준비도 매핑·안전 리뷰를 단계로 분리하면 각 단계를 따로 검사할 수 있습니다.
+
+**Q. 왜 실제 데이터 대신 합성 시나리오만 사용하나?**
+A. 실제 환자 데이터나 EMR/HIS 연동 없이도 프로토콜 사전 리뷰 워크플로우 자체는 증명할 수 있고, 안전 경계(07절)를 지키면서 전체 산출물을 공개 저장소에 남길 수 있기 때문입니다. 시나리오의 의학적 개연성은 별도 문서(`medical_plausibility_safety_review.md`)로 사후 검토했습니다.
+
+**Q. 왜 근거 소스로 ClinicalTrials.gov와 PubMed를 선택했나?**
+A. 둘 다 공개 API(ClinicalTrials.gov API v2, NCBI E-utilities)로 구조화된 레코드를 제공해 API 키 없이 재현 가능한 검색이 가능하고, 유사 시험 비교와 문헌 후보 스크리닝이라는 사전 리뷰 업무에 직접 대응됩니다. 검색 결과는 NCT ID 기준으로 중복 제거한 뒤 로컬에서 관련도 랭킹을 매겨 근거 추적을 남깁니다.
+
+**Q. 왜 안전 크리틱(safety critic)을 별도 단계로 두었나?**
+A. 프로토콜 승인 주장, 규제 준수 보장, 환자별 치료 권고, 모집 보장 같은 금지 표현을 정규식 기반 결정적 체크(`FORBIDDEN_CLAIM_PATTERNS`)로 최종 리포트 생성 전에 걸러내기 위해서입니다. 시스템이 권한을 넘는 주장을 하지 않는다는 것을 프롬프트가 아니라 코드 구조로 강제합니다.
+
+**Q. 왜 웹 앱이 아니라 CLI를 먼저 만들고, UI는 정적 대시보드로 제한했나?**
+A. CLI 워크플로우가 디버깅과 포트폴리오 증거(재현 가능한 run 산출물) 확보에 유리하다고 판단했습니다(`docs/11`). 이후 UI는 `docs/18`의 의사결정에 따라 백엔드·네트워크 호출·외부 패키지가 없는 읽기 전용 대시보드로 범위를 제한하고, CLI를 single source of truth로 유지했습니다.
