@@ -21,7 +21,7 @@ GitHub repository:
 | [07. Safety Boundary](#07-safety-boundary) | What this system does not claim to do |
 | [08. Quick Start](#08-quick-start) | How to run the current CLI prototype |
 | [09. Next Work](#09-next-work) | Recommended post-submission build plan |
-| [10. Why It Was Built This Way — Technical Choice Q&A (기술 선택 Q&A)](#10-why-it-was-built-this-way--technical-choice-qa-기술-선택-qa) | Design rationale summary for portfolio review (English / Korean) |
+| [10. Why It Was Built This Way — Technical Choice Q&A (기술 선택 Q&A)](#10-why-it-was-built-this-way--technical-choice-qa-기술-선택-qa) | Design rationale summary (English / Korean) |
 
 ## 01. Submission Status
 
