@@ -1,8 +1,8 @@
-# Post-Submission Retrospective
+# Project Retrospective
 
 ## Purpose
 
-This document explains the project after proposal submission from a portfolio perspective.
+This document explains the project from a portfolio perspective after the competition-driven build cycle.
 
 The goal is to make the project understandable to a reviewer who wants to know:
 
@@ -56,9 +56,9 @@ Examples:
 
 This is not a direct EMR integration project yet. It is a pre-integration planning and review-support project.
 
-## What Was Implemented Before Submission
+## What Was Implemented In The First Build Cycle
 
-At submission time, the project already included a reproducible MVP:
+The first build cycle produced a reproducible MVP:
 
 - standard-library Python CLI,
 - synthetic Type 2 diabetes Phase II scenario,
@@ -107,26 +107,20 @@ This boundary should remain visible in the README, proposal notes, and future de
 
 - The scope became specific enough to be credible.
 - The project connects directly to Medical IT and hospital research support work.
-- The MVP existed before submission, so the proposal was not only conceptual.
+- The MVP was implemented alongside the proposal work, so the project was not only conceptual.
 - Public and synthetic data boundaries reduced privacy and safety risk.
 - The repository now contains a traceable history of decisions, drafts, and implementation outputs.
 
-## Current Weak Points
+## Weak Points Identified During Development
 
-- Scenario coverage is still narrow because only Scenario 001 is implemented.
-- PubMed/NCBI retrieval is planned but not yet implemented as a working agent step.
-- The current interface is CLI-only.
-- Evaluation is still mostly scenario-based and manually reviewed.
-- The repository needs a shorter portfolio narrative for external readers.
+- Scenario-based evaluation still uses only two synthetic cases.
+- Clinical expert and hospital user evaluation has not been performed.
+- Public-source extraction remains keyword and regular-expression based.
+- The dashboard is a static reviewer view rather than a production application.
+- Evaluation is intentionally internal and does not establish clinical validity.
 
-## Next Build Priorities
+## Portfolio Closeout
 
-Recommended order:
+The planned portfolio scope now includes Scenario 002, PubMed retrieval, structured eligibility extraction, reviewer summaries, regression tests, CI, and a static reviewer dashboard.
 
-1. Add Scenario 002 with a different clinical area.
-2. Add PubMed/NCBI E-utilities retrieval as a documented evidence step.
-3. Improve numeric eligibility and endpoint extraction.
-4. Generate a cleaner reviewer-facing report from each run.
-5. Add a small UI only after the CLI workflow remains reproducible.
-
-The project should continue to prioritize traceability and safety over UI polish.
+Future development should begin only when it adds stronger evidence, such as clinical expert review, institution-specific data-readiness validation, or measured extraction accuracy. The project should continue to prioritize traceability and safety over feature volume.

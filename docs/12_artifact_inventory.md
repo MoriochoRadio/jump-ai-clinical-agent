@@ -37,8 +37,8 @@ GitHub repository:
 - `docs/11_mvp_agent_workflow.md`
 - `docs/12_artifact_inventory.md`
 - `docs/13_portfolio_improvement_plan.md`
-- `docs/14_submission_record.md`
-- `docs/15_post_submission_retrospective.md`
+- `docs/14_competition_participation_record.md`
+- `docs/15_project_retrospective.md`
 - `docs/16_seed_project_reference_analysis.md`
 - `docs/17_reviewer_workflow_diagram.md`
 - `docs/18_next_portfolio_improvement_decision.md`
@@ -164,8 +164,8 @@ Current state:
 - project is versioned locally and pushed to GitHub,
 - durable project artifacts are committed in the local Git repository,
 - `origin` remote points to `https://github.com/MoriochoRadio/jump-ai-clinical-agent.git`,
-- competition proposal was submitted on 2026-07-08,
-- public post-submission record is tracked in `docs/14_submission_record.md`,
+- the project was developed through the 4th JUMP AI competition participation and proposal-preparation process,
+- the public competition context is tracked in `docs/14_competition_participation_record.md`,
 - Scenario 002 has been added as a cross-domain generalization check for an oncology immunotherapy protocol scenario,
 - PubMed/NCBI E-utilities retrieval has been added as a second public evidence-source step with literature metadata candidates, abstract-screening signals, structured manual screening decisions, and accepted-literature grouping in generated reports,
 - comparator trial eligibility extraction now captures screening signals such as ECOG, PD-L1 thresholds, RECIST, stage/extent, biomarker rules, safety exclusions, and endpoint timing,
@@ -175,6 +175,7 @@ Current state:
 - a reviewer-oriented workflow diagram now summarizes the input, checks, evidence path, outputs, and safety boundary,
 - the next portfolio improvement decision selects a minimal static reviewer dashboard over Scenario 003,
 - a static read-only Scenario 002 reviewer dashboard has been added.
+- the README now presents the problem, implementation, results, AI-assisted workflow, safety boundary, and reproducibility path for first-time reviewers.
 
 Recommended next repository step:
 

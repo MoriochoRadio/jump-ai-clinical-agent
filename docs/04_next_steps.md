@@ -82,9 +82,9 @@
 - [x] Review final competition fit and competitiveness before HWPX submission.
 - [x] Prepare HWPX paste-ready source text matching the 8-section PDF template.
 - [x] Verify final page and layout fit in the local HWPX/HWP document.
-- [x] Submit competition proposal.
-- [x] Record post-submission portfolio status.
-- [x] Draft post-submission retrospective for GitHub reviewers.
+- [x] Complete the competition participation and proposal-preparation cycle.
+- [x] Record the competition context and public portfolio boundary.
+- [x] Draft a project retrospective for GitHub reviewers.
 - [x] Analyze `seed-project` as a reference portfolio structure.
 - [x] Adapt README toward a problem-first portfolio flow inspired by `seed-project`.
 - [x] Add Scenario 002 with a different clinical area.
@@ -104,4 +104,5 @@
 - [x] Add a small architecture or workflow diagram for reviewer orientation.
 - [x] Decide whether the next portfolio improvement should be a small UI or another scenario.
 - [x] Build a minimal static reviewer dashboard for `scenario_002_run_001`.
-- [ ] Review the static dashboard locally and decide whether to publish a hosted demo later.
+- [x] Review the repository as a complete portfolio artifact and finalize its reader-facing documentation.
+- [ ] Decide whether to publish the static dashboard as a hosted demo later.

@@ -75,7 +75,7 @@ The current project should not copy the completed capstone tone too aggressively
 Reasons:
 
 - `seed-project` is a completed implementation with model training, UI, performance charts, and final deliverables.
-- `jump-ai-clinical-agent` is currently a submitted proposal plus early MVP.
+- `jump-ai-clinical-agent` is a competition-driven portfolio prototype with reproducible CLI and dashboard artifacts.
 - Overstating outcomes would reduce credibility.
 - Healthcare AI review support needs cautious language.
 
@@ -111,7 +111,7 @@ Short-term README improvements:
 - add a compact table of contents,
 - add a "Why This Problem" section,
 - add a "Current MVP Evidence" section,
-- add links to the post-submission retrospective and submission record,
+- add links to the project retrospective and competition participation record,
 - add one small architecture or workflow diagram if not already visible.
 
 Medium-term README improvements:
@@ -132,4 +132,15 @@ However, the current project should remain more conservative:
 - more explicit about limitations,
 - more careful about clinical and regulatory boundaries.
 
-This is the better fit for a submitted healthcare AI proposal and Medical IT portfolio.
+This is the better fit for a healthcare AI and Medical IT portfolio built through a competition participation process.
+
+## Final Application
+
+The final README follows the reference projects in several ways:
+
+- leads with the problem and intended user before implementation detail,
+- separates implemented scope from medical and regulatory boundaries,
+- reports scenario outcomes with concrete counts and internal scores,
+- explains why strong-looking scores are not clinical performance claims,
+- documents AI assistance separately from human verification,
+- gives first-time reviewers direct links to the dashboard, summary, report, comparison, and score artifacts.

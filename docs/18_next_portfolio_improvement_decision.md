@@ -13,7 +13,7 @@ This decision is for portfolio value and repository clarity, not for competition
 
 The repository already includes:
 
-- a submitted competition proposal record,
+- a competition participation and proposal-preparation record,
 - two synthetic clinical scenarios,
 - public ClinicalTrials.gov retrieval,
 - PubMed metadata retrieval and manual screening support,
@@ -104,6 +104,7 @@ Implementation status:
 
 - completed as `dashboard/scenario_002_review.html`,
 - guarded by a regression test in `tests/test_dashboard_artifact.py`.
+- connected to the first-time-reader flow in the final portfolio README.
 
 Initial constraints:
 

@@ -1,12 +1,12 @@
-# Submission Record
+# Competition Participation Record
 
 ## Summary
 
-The proposal for the 4th JUMP AI / AI drug development challenge was submitted on 2026-07-08.
+This project was planned and developed while participating in the 4th JUMP AI / AI drug development challenge.
 
-This document records what was submitted and how it should be represented in the public portfolio repository.
+This document records the competition context and how the resulting work should be represented in the public portfolio repository. It does not claim an award, finalist result, or official evaluation outcome.
 
-## Submitted Direction
+## Competition Direction
 
 - Competition: 4th JUMP AI / AI drug development challenge
 - Field: regulatory response and intelligent clinical trial design
@@ -16,7 +16,7 @@ This document records what was submitted and how it should be represented in the
 
 ## Project Scope
 
-The submitted proposal defines an agentic AI workflow for early clinical trial protocol pre-review.
+The prepared proposal defines an agentic AI workflow for early clinical trial protocol pre-review.
 
 The system is intended to help hospital clinical research and Medical IT support teams prepare a traceable pre-review packet before expert review.
 
@@ -29,9 +29,9 @@ The project focuses on:
 - safety and responsibility boundary checks,
 - final pre-review report generation.
 
-## Implemented MVP At Submission
+## Implemented MVP During Participation
 
-At submission time, the repository already included a working standard-library Python CLI prototype.
+During the competition participation period, the repository already included a working standard-library Python CLI prototype.
 
 Implemented Scenario 001:
 
@@ -66,7 +66,7 @@ The public repository should keep:
 The public repository should not keep:
 
 - private downloaded competition templates,
-- final submitted HWPX/PDF files if they contain private submission metadata,
+- local HWPX/PDF proposal files if they contain private competition metadata,
 - credentials,
 - real patient data,
 - real EMR/HIS exports,
@@ -74,7 +74,7 @@ The public repository should not keep:
 
 ## Safety Position
 
-The submitted project does not claim to:
+The project does not claim to:
 
 - approve clinical trial protocols,
 - certify regulatory compliance,
@@ -86,13 +86,14 @@ The submitted project does not claim to:
 
 This boundary is important for both healthcare safety and portfolio credibility.
 
-## Post-Submission Portfolio Goal
+## Portfolio Closeout
 
-The next portfolio goal is to make the repository understandable to an external reviewer in under five minutes.
+The portfolio goal is to make the repository understandable to an external reviewer in under five minutes.
 
-The strongest next additions are:
+The completed portfolio additions are:
 
 - a concise retrospective explaining why this problem was selected,
-- Scenario 002 to show the workflow generalizes beyond one disease area,
+- Scenario 002 showing that the workflow can be applied to another disease area,
 - PubMed/NCBI E-utilities retrieval as a documented evidence step,
-- a small interface only after the CLI workflow remains reproducible.
+- a small read-only reviewer interface backed by committed run artifacts,
+- a reader-facing README that connects the problem, implementation, results, and limitations.

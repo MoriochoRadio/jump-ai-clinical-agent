@@ -72,17 +72,17 @@ Update the repository README so that a GitHub visitor can quickly understand:
 - Run instructions added.
 - Safety boundaries made explicit.
 - Near-term roadmap clarified.
-- Competition proposal submission status added after 2026-07-08 submission.
-- Public submission record added in `docs/14_submission_record.md`.
-- Post-submission retrospective added in `docs/15_post_submission_retrospective.md`.
+- Competition participation context added to the portfolio narrative.
+- Public participation record added in `docs/14_competition_participation_record.md`.
+- Project retrospective added in `docs/15_project_retrospective.md`.
 - `seed-project` reference structure analyzed in `docs/16_seed_project_reference_analysis.md`.
 - README adapted into a problem-first portfolio flow inspired by `seed-project`.
 
-## Next Recommended Step
+## Portfolio Closeout Status
 
 Scenario 002, reviewer summaries, regression tests, CI, and reviewer workflow diagrams have now been added.
 
-The next recommended step is a minimal static reviewer dashboard for `scenario_002_run_001`. The dashboard should be read-only, use committed outputs, avoid patient-level workflows, and keep the CLI prototype as the source of truth.
+The minimal static reviewer dashboard for `scenario_002_run_001` is complete. The final reader-facing README now connects the problem definition, workflow, measurable outputs, AI-assisted development process, limitations, and reproducibility instructions.
 
 Decision record:
 
