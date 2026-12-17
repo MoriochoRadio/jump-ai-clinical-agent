@@ -5,7 +5,7 @@ let docx;
 try {
   docx = require("docx");
 } catch (_err) {
-  docx = require("C:/Users/neo62/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/docx");
+  throw new Error("docx 패키지가 필요합니다: npm install docx");
 }
 
 const {

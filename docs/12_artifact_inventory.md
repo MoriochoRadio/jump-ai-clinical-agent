@@ -6,7 +6,7 @@ The project artifacts are currently local.
 
 Primary project folder:
 
-- `C:\Users\neo62\Documents\Codex\2026-07-06\new-chat\work\jump-ai-clinical-agent`
+- 이 저장소 (`jump-ai-clinical-agent/`)
 
 Git status:
 

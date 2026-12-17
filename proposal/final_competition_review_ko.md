@@ -4,7 +4,7 @@ Date: 2026-07-08
 
 Reviewed materials:
 
-- `C:\Users\neo62\Downloads\(공고)AI 신약개발 경진대회.pdf`
+- 대회 공고문 PDF `(공고)AI 신약개발 경진대회.pdf` (저장소에는 넣지 않음)
 - DAKER competition page: https://daker.ai/public/hackathons/4th-jump-ai-agentic-drug-challenge
 - `proposal/submission_form_condensed_ko.md`
 - `proposal/submission_format_decision.md`
